@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Boldonse&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NO:wght@100..400&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+h1 {
+    font-family: "Playwrite NO", system-ui;
+    font-weight: 400px;
+    text-align: center;
+}
+ul li {
+    font-family: "Playwrite NO", system-ui;
+    font-weight: 400px;
+    margin-left: 550px;
+}
+.box {
+     width: 100px;
+    height: 100px;
+    background-color:rgb(247, 144, 158);
+    border-radius: 50px;
+}
+.forming {
+     border-radius: 50px;
+    width: 100px;
+    height: 100px;
+    margin-left: 550px;
+}
+body {
+    background-color: rgb(60, 109, 138);
+}
